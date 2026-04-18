@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | A.CrawfordMurphy, LLC</title>
+  <meta name="description" content="Leadership coaching packages and organizational development services from A.CrawfordMurphy, LLC — tailored for individuals, teams, and organizations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span>A.</span>CrawfordMurphy, LLC</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="this.parentElement.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Book a Session</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section style="background: linear-gradient(135deg, var(--dark-teal), var(--teal)); padding: 90px 1.5rem 70px;">
+    <div class="container">
+      <span class="section-label" style="color:var(--gold);">Services</span>
+      <h1 style="color:var(--white);">A Thoughtful Approach<br>to Leadership Growth</h1>
+      <p style="color:rgba(255,255,255,0.8); max-width:600px; font-size:1.1rem; margin-top:1rem;">You have options based on your goals — whether you're an individual leader or an organization ready to invest in your people.</p>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+        <a href="#coaching" class="btn btn-primary">Coaching Packages</a>
+        <a href="#organizations" class="btn btn-light">Org Development</a>
+      </div>
+    </div>
+  </section>
+  <div class="gradient-bar"></div>
+
+  <!-- Intro Toggle -->
+  <section class="bg-cream">
+    <div class="container text-center">
+      <span class="section-label">Where Would You Like to Grow?</span>
+      <h2>Two Pathways. One Commitment to Your Growth.</h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem; margin-top:2.5rem; max-width:700px; margin-left:auto; margin-right:auto;">
+        <a href="#coaching" style="display:block; background:var(--white); border-radius:var(--radius); padding:2rem; box-shadow:var(--shadow); border-top:4px solid var(--coral); text-decoration:none; transition:transform 0.25s; text-align:left;">
+          <h4 style="color:var(--coral); margin-bottom:0.5rem;">For Individuals</h4>
+          <h3 style="font-size:1.2rem; margin-bottom:0.5rem;">Leadership Coaching</h3>
+          <p style="font-size:0.92rem; margin:0;">Personalized coaching to accelerate your leadership growth and transformation.</p>
+        </a>
+        <a href="#organizations" style="display:block; background:var(--white); border-radius:var(--radius); padding:2rem; box-shadow:var(--shadow); border-top:4px solid var(--teal); text-decoration:none; transition:transform 0.25s; text-align:left;">
+          <h4 style="color:var(--teal); margin-bottom:0.5rem;">For Organizations</h4>
+          <h3 style="font-size:1.2rem; margin-bottom:0.5rem;">Organizational Development</h3>
+          <p style="font-size:0.92rem; margin:0;">Scalable consulting and training to elevate team performance and culture.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COACHING PACKAGES ===== -->
+  <section id="coaching" class="bg-white">
+    <div class="container">
+      <div class="text-center" style="max-width:720px; margin:0 auto 3rem;">
+        <span class="section-label">For Individuals</span>
+        <h2>Leadership Coaching Packages</h2>
+        <p>All coaching engagements begin with a complimentary session to ensure the right fit and a clear path forward.</p>
+      </div>
+
+      <div class="service-cards">
+
+        <!-- Free Session -->
+        <div class="service-card">
+          <div class="service-card-badge" style="background:rgba(230,193,106,0.15); color:var(--gold);">Free · Best Place to Start</div>
+          <h3>Complimentary Clarity Session</h3>
+          <p class="meta">30 minutes · Virtual (Zoom)</p>
+          <p>A no-cost session designed to deliver immediate value while helping us determine whether we're the right fit to work together. We'll explore your current leadership challenges, goals, and areas where you feel stuck or ready to grow.</p>
+          <h4 style="margin-top:1rem; margin-bottom:0.5rem;">You'll walk away with:</h4>
+          <ul>
+            <li>A clear understanding of your top leadership priorities</li>
+            <li>Insight into one or two key mindset or strategy shifts</li>
+            <li>Personalized recommendations for your next steps</li>
+            <li>A preview of the coaching experience and approach</li>
+          </ul>
+          <div class="best-for">
+            <h4>Ideal For</h4>
+            <p>Leaders who are curious about coaching, ready to invest in their growth, and want to start with clarity and confidence.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem; width:100%; text-align:center;">Schedule Your Free Session</a>
+        </div>
+
+        <!-- 1-Month -->
+        <div class="service-card">
+          <div class="service-card-badge">High Impact · Short Term</div>
+          <h3>1-Month Leadership Accelerator</h3>
+          <p class="meta">4 Weeks · Bi-Weekly 60-Minute Sessions + Support</p>
+          <p>A short-term, high-impact package perfect for leaders who need focused support around a specific challenge or transition — stepping into a new role, managing a difficult situation, or seeking quick clarity.</p>
+          <h4 style="margin-top:1rem; margin-bottom:0.5rem;">What's included:</h4>
+          <ul>
+            <li>2 private coaching sessions (every two weeks)</li>
+            <li>Defined goal-setting and success metrics</li>
+            <li>Action-oriented strategies you can implement immediately</li>
+            <li>Email or message support between sessions (limited)</li>
+          </ul>
+          <div class="best-for">
+            <h4>Best For</h4>
+            <p>Immediate problem-solving · Building confidence in a new role · Navigating a specific decision or challenge</p>
+          </div>
+          <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem; width:100%; text-align:center;">Get Started</a>
+        </div>
+
+        <!-- 3-Month -->
+        <div class="service-card">
+          <div class="service-card-badge" style="background:rgba(47,111,109,0.1); color:var(--teal);">Most Comprehensive</div>
+          <h3>3-Month Leadership Transformation Program</h3>
+          <p class="meta">12 Weeks · Biweekly Sessions + Ongoing Support</p>
+          <p>A deeper coaching experience designed to create lasting transformation in how you lead, think, and show up. We go beyond surface-level fixes to work on sustainable growth, leadership identity, and long-term success.</p>
+          <h4 style="margin-top:1rem; margin-bottom:0.5rem;">What's included:</h4>
+          <ul>
+            <li>6 private coaching sessions over 12 weeks</li>
+            <li>Personalized leadership development plan</li>
+            <li>Deep work on mindset, communication, and decision-making</li>
+            <li>Tools, frameworks, and exercises tailored to your goals</li>
+            <li>Ongoing support between sessions (email or messaging)</li>
+            <li>Progress tracking and mid-point recalibration</li>
+          </ul>
+          <div class="best-for">
+            <h4>Best For</h4>
+            <p>Leaders ready for meaningful growth · Improving team dynamics · Strengthening executive presence · Long-term career clarity</p>
+          </div>
+          <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem; width:100%; text-align:center;">Get Started</a>
+        </div>
+
+        <!-- Mentoring -->
+        <div class="service-card">
+          <div class="service-card-badge" style="background:rgba(166,58,75,0.1); color:var(--deep-rose);">Ongoing Partnership</div>
+          <h3>Leadership Mentoring</h3>
+          <p class="meta">Monthly Retainer · 3-Month Minimum Recommended</p>
+          <p>Designed for leaders who want consistent, long-term guidance and a trusted thought partner. A flexible, relationship-driven offering where you gain ongoing access to support as new challenges and opportunities arise.</p>
+          <h4 style="margin-top:1rem; margin-bottom:0.5rem;">What's included:</h4>
+          <ul>
+            <li>2–4 coaching/mentoring sessions per month</li>
+            <li>Priority access for real-time challenges and decision-making</li>
+            <li>Strategic guidance across leadership, career, and personal growth</li>
+            <li>Accountability and long-term development tracking</li>
+          </ul>
+          <div class="best-for">
+            <h4>Best For</h4>
+            <p>Executives &amp; senior leaders · Entrepreneurs &amp; founders · Leaders navigating ongoing complexity · Those seeking a trusted advisor</p>
+          </div>
+          <a href="contact.html" class="btn btn-outline" style="margin-top:1.5rem; width:100%; text-align:center;">Inquire About Mentoring</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORGANIZATIONAL SERVICES ===== -->
+  <section id="organizations" class="bg-sand">
+    <div class="container">
+      <div class="text-center" style="max-width:720px; margin:0 auto 3rem;">
+        <span class="section-label">For Organizations</span>
+        <h2>Leadership Development for Teams &amp; Organizations</h2>
+        <p>We provide leadership development through two complementary approaches — rooted in both organizational development principles and faith-centered formation.</p>
+      </div>
+
+      <div class="org-grid">
+
+        <div class="org-card">
+          <h3>Organizational Leadership Development</h3>
+          <p>Leadership development rooted in organizational development principles that strengthen leadership capability, talent development, and workforce effectiveness. We support organizations seeking to grow strong leaders while aligning people, strategy, and culture.</p>
+          <h4 style="color:var(--peach); margin-top:1.5rem;">Services May Include</h4>
+          <ul>
+            <li>Leadership development initiatives</li>
+            <li>Organizational effectiveness consulting</li>
+            <li>Talent and leadership pipeline development</li>
+            <li>Strategic leadership workshops</li>
+          </ul>
+        </div>
+
+        <div class="org-card">
+          <h3>Faith-Based Leadership Development &amp; Discipleship</h3>
+          <p>Faith-centered leadership development that integrates leadership principles with spiritual formation and discipleship. These programs help individuals and ministry leaders grow in character, purpose, and service while strengthening their leadership impact.</p>
+          <h4 style="color:var(--peach); margin-top:1.5rem;">Offerings May Include</h4>
+          <ul>
+            <li>Faith-based leadership development programs</li>
+            <li>Discipleship and leadership formation processes</li>
+            <li>Leadership workshops and retreats</li>
+            <li>Coaching for ministry and faith-based leaders</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div style="margin-top:2rem; text-align:center;">
+        <a href="contact.html" class="btn btn-outline">Inquire About Organizational Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Speaking -->
+  <section id="speaking" class="bg-cream">
+    <div class="container">
+      <div class="split">
+        <div class="split-text">
+          <span class="section-label">Speaking &amp; Workshops</span>
+          <h2>Insights That Inspire Lasting Growth</h2>
+          <p>Anita Crawford-Murphy is a dynamic speaker who connects deeply with audiences and translates real-world leadership challenges into practical insights that inspire lasting growth.</p>
+          <p>Whether for a leadership summit, organizational retreat, professional development event, or workshop series, Anita brings depth, authenticity, and actionable wisdom to every engagement.</p>
+          <a href="contact.html" class="btn btn-primary mt-2">Inquire About Speaking</a>
+        </div>
+        <div class="split-visual">
+          <blockquote>"Real leadership growth happens when knowledge meets reflection — and reflection meets action."</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Get Started -->
+  <section class="bg-white">
+    <div class="container text-center" style="max-width:700px;">
+      <span class="section-label">How to Get Started</span>
+      <h2>Your Path Forward Begins Here</h2>
+      <p style="font-size:1.05rem;">Begin with the Complimentary Clarity Session to explore your goals and determine the best path forward. From there, we'll recommend the package that aligns with your needs, timeline, and vision for growth.</p>
+      <div style="display:flex; flex-direction:column; gap:1rem; margin-top:2.5rem; align-items:flex-start; max-width:480px; margin-left:auto; margin-right:auto;">
+        <div style="display:flex; gap:1.2rem; align-items:flex-start; text-align:left;">
+          <div style="width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--coral),var(--peach)); display:flex; align-items:center; justify-content:center; font-weight:700; color:white; flex-shrink:0;">1</div>
+          <div><strong style="color:var(--dark-teal);">Schedule Your Free Clarity Session</strong><p style="margin:0.2rem 0 0; font-size:0.92rem;">Book a free 30-minute virtual conversation to explore your goals.</p></div>
+        </div>
+        <div style="display:flex; gap:1.2rem; align-items:flex-start; text-align:left;">
+          <div style="width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--peach),var(--gold)); display:flex; align-items:center; justify-content:center; font-weight:700; color:white; flex-shrink:0;">2</div>
+          <div><strong style="color:var(--dark-teal);">Get Your Personalized Recommendation</strong><p style="margin:0.2rem 0 0; font-size:0.92rem;">We'll match you with the right package based on your needs and timeline.</p></div>
+        </div>
+        <div style="display:flex; gap:1.2rem; align-items:flex-start; text-align:left;">
+          <div style="width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--teal),var(--dark-teal)); display:flex; align-items:center; justify-content:center; font-weight:700; color:white; flex-shrink:0;">3</div>
+          <div><strong style="color:var(--dark-teal);">Begin Your Leadership Journey</strong><p style="margin:0.2rem 0 0; font-size:0.92rem;">Step into focused, purposeful growth with a trusted partner by your side.</p></div>
+        </div>
+      </div>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:2.5rem;">Schedule Your Session Today</a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <span class="section-label" style="color:var(--gold);">A Final Note</span>
+      <h2>This Work Is Personal</h2>
+      <p>It's about who you are as a leader — and who you're becoming. If you're ready to invest in yourself, Anita is here to partner with you every step of the way.</p>
+      <a href="contact.html" class="btn btn-primary">Begin the Conversation</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo"><span>A.</span>CrawfordMurphy, LLC</div>
+        <p>An organizational development consultancy dedicated to developing confident, capable leaders who create meaningful and lasting impact.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Anita</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#coaching">Leadership Coaching</a></li>
+          <li><a href="services.html#organizations">Organizational Development</a></li>
+          <li><a href="services.html#speaking">Speaking &amp; Workshops</a></li>
+          <li><a href="contact.html">Free Clarity Session</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 A.CrawfordMurphy, LLC. All rights reserved.</span>
+      <span>Associate Certified Coach (ACC) · International Coaching Federation</span>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | A.CrawfordMurphy, LLC</title>
+  <meta name="description" content="Schedule your complimentary Clarity Session or reach out to A.CrawfordMurphy, LLC to explore leadership coaching and organizational development services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .clarity-banner {
+      background: linear-gradient(135deg, var(--coral) 0%, var(--peach) 60%, var(--gold) 100%);
+      border-radius: var(--radius);
+      padding: 2rem 2rem;
+      margin-bottom: 2.5rem;
+      color: var(--white);
+    }
+    .clarity-banner h3 { color: var(--white); margin-bottom: 0.5rem; }
+    .clarity-banner p { color: rgba(255,255,255,0.9); margin: 0; font-size: 0.97rem; }
+    .clarity-banner .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.25);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.8rem;
+      border-radius: 50px;
+      margin-bottom: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span>A.</span>CrawfordMurphy, LLC</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="this.parentElement.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Book a Session</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="contact-hero">
+    <span class="section-label" style="color:var(--gold); display:block; text-align:center;">Let's Connect</span>
+    <h1>Begin Your Leadership Journey</h1>
+    <p>Schedule your complimentary Clarity Session, ask a question, or reach out to explore how we can work together.</p>
+  </section>
+  <div class="gradient-bar"></div>
+
+  <!-- Contact Grid -->
+  <section class="bg-cream">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: Info -->
+        <div class="contact-info">
+
+          <div class="clarity-banner">
+            <span class="tag">Free · 30 Minutes · Zoom</span>
+            <h3>Complimentary Clarity Session</h3>
+            <p>Start here. This no-cost virtual session is designed to deliver immediate value while helping us explore whether we're the right fit to work together. You'll walk away with clarity on your priorities and your next steps — no commitment required.</p>
+          </div>
+
+          <h3>Other Ways to Reach Us</h3>
+
+          <div class="contact-info-item">
+            <div class="icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>Use the contact form or reach out directly.<br><a href="mailto:info@acrawfordmurphy.com" style="color:var(--teal); font-weight:600;">info@acrawfordmurphy.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="icon">💻</div>
+            <div>
+              <strong>Sessions</strong>
+              <p>All sessions are conducted virtually via Zoom for flexibility and convenience.</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="icon">🌍</div>
+            <div>
+              <strong>Who We Serve</strong>
+              <p>For-profit, nonprofit, government contracting organizations, and individual leaders — across sectors.</p>
+            </div>
+          </div>
+
+          <div style="background:var(--white); border-radius:var(--radius); padding:1.8rem; box-shadow:var(--shadow); margin-top:2rem;">
+            <h4 style="margin-bottom:1rem;">What to Expect</h4>
+            <div style="display:flex; flex-direction:column; gap:0.9rem;">
+              <div style="display:flex; gap:0.9rem; align-items:flex-start;">
+                <span style="color:var(--coral); font-weight:700; flex-shrink:0;">01</span>
+                <p style="margin:0; font-size:0.93rem;"><strong>Submit your inquiry</strong> using the form. We'll respond within 1–2 business days.</p>
+              </div>
+              <div style="display:flex; gap:0.9rem; align-items:flex-start;">
+                <span style="color:var(--peach); font-weight:700; flex-shrink:0;">02</span>
+                <p style="margin:0; font-size:0.93rem;"><strong>Schedule your free 30-minute Clarity Session</strong> at a time that works for you.</p>
+              </div>
+              <div style="display:flex; gap:0.9rem; align-items:flex-start;">
+                <span style="color:var(--gold); font-weight:700; flex-shrink:0;">03</span>
+                <p style="margin:0; font-size:0.93rem;"><strong>Receive personalized recommendations</strong> for your leadership growth path.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+          <form action="#" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name <span style="color:var(--deep-rose);">*</span></label>
+                <input type="text" id="first-name" name="first_name" placeholder="Jane" required autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name <span style="color:var(--deep-rose);">*</span></label>
+                <input type="text" id="last-name" name="last_name" placeholder="Smith" required autocomplete="family-name" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span style="color:var(--deep-rose);">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="organization">Organization / Title</label>
+              <input type="text" id="organization" name="organization" placeholder="Your company or role" autocomplete="organization" />
+            </div>
+
+            <div class="form-group">
+              <label for="interest">I'm Interested In <span style="color:var(--deep-rose);">*</span></label>
+              <select id="interest" name="interest" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="clarity-session">Complimentary Clarity Session (Free)</option>
+                <option value="accelerator">1-Month Leadership Accelerator</option>
+                <option value="transformation">3-Month Leadership Transformation Program</option>
+                <option value="mentoring">Leadership Mentoring (Ongoing)</option>
+                <option value="org-development">Organizational Leadership Development</option>
+                <option value="faith-based">Faith-Based Leadership Development</option>
+                <option value="speaking">Speaking &amp; Workshops</option>
+                <option value="other">Other / Not Sure Yet</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell Me About Your Goals <span style="color:var(--deep-rose);">*</span></label>
+              <textarea id="message" name="message" placeholder="Share a bit about where you are, what you're navigating, and what you're hoping to achieve..." required></textarea>
+            </div>
+
+            <div class="form-group" style="display:flex; align-items:flex-start; gap:0.7rem;">
+              <input type="checkbox" id="consent" name="consent" required style="width:auto; margin-top:3px; flex-shrink:0;" />
+              <label for="consent" style="font-size:0.82rem; text-transform:none; letter-spacing:0; font-weight:400; color:var(--text-mid);">I agree to be contacted by A.CrawfordMurphy, LLC regarding my inquiry. My information will not be shared or sold.</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; font-size:1rem; padding:1rem;">Send My Message &amp; Request a Session</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Banner -->
+  <div class="quote-banner">
+    <blockquote>"If you're ready to invest in yourself, I'm here to partner with you every step of the way."</blockquote>
+    <cite>— Anita Crawford-Murphy</cite>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <span class="section-label" style="color:var(--gold);">A Commitment to Leadership That Matters</span>
+      <h2>Strong Leadership Creates Lasting Impact</h2>
+      <p>At A.CrawfordMurphy, LLC, we believe strong leadership strengthens organizations, communities, and lives. Our work is grounded in the belief that when leaders grow in clarity, character, and capability, they create meaningful and lasting impact.</p>
+      <a href="services.html" class="btn btn-light">Explore All Services</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo"><span>A.</span>CrawfordMurphy, LLC</div>
+        <p>An organizational development consultancy dedicated to developing confident, capable leaders who create meaningful and lasting impact.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Anita</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#coaching">Leadership Coaching</a></li>
+          <li><a href="services.html#organizations">Organizational Development</a></li>
+          <li><a href="services.html#speaking">Speaking &amp; Workshops</a></li>
+          <li><a href="contact.html">Free Clarity Session</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 A.CrawfordMurphy, LLC. All rights reserved.</span>
+      <span>Associate Certified Coach (ACC) · International Coaching Federation</span>
+    </div>
+  </footer>
+
+</body>
+</html>
