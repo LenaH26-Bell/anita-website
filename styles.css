@@ -240,6 +240,17 @@ section { padding: 80px 0; }
 
 .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
 
+.hero-logo {
+  max-width: 240px;
+  margin: 0 auto 2rem;
+}
+
+.hero-logo img {
+  width: 100%;
+  display: block;
+  filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.18));
+}
+
 /* --- Gradient Divider --- */
 .gradient-bar {
   height: 5px;
@@ -291,9 +302,19 @@ section { padding: 80px 0; }
   border-radius: 16px;
   min-height: 360px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 3rem;
+  gap: 1.75rem;
+  padding: 2rem;
+}
+
+.split-visual img.split-headshot {
+  max-width: 260px;
+  width: 100%;
+  border-radius: 26px;
+  box-shadow: 0 16px 35px rgba(0,0,0,0.18);
+  border: 6px solid rgba(255,255,255,0.22);
 }
 
 .split-visual blockquote {
@@ -303,6 +324,7 @@ section { padding: 80px 0; }
   line-height: 1.4;
   text-align: center;
   font-style: italic;
+  max-width: 22rem;
 }
 
 /* --- Service Cards --- */
