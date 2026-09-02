@@ -9,29 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <style>
-    .clarity-banner {
-      background: linear-gradient(135deg, var(--coral) 0%, var(--peach) 60%, var(--gold) 100%);
-      border-radius: var(--radius);
-      padding: 2rem 2rem;
-      margin-bottom: 2.5rem;
-      color: var(--white);
-    }
-    .clarity-banner h3 { color: var(--white); margin-bottom: 0.5rem; }
-    .clarity-banner p { color: rgba(255,255,255,0.9); margin: 0; font-size: 0.97rem; }
-    .clarity-banner .tag {
-      display: inline-block;
-      background: rgba(255,255,255,0.25);
-      color: var(--white);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.25rem 0.8rem;
-      border-radius: 50px;
-      margin-bottom: 0.8rem;
-    }
-  </style>
+  <script type="text/javascript" src="https://calendly.com/assets/external/widget.js"></script>
 </head>
 <body>
 
@@ -63,34 +41,48 @@
   <!-- Contact Grid -->
   <section class="bg-cream">
     <div class="container">
-      <div class="contact-grid">
+      <div style="max-width: 900px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <h2 style="margin-bottom: 0.5rem;">Schedule Your Clarity Session</h2>
+          <p style="font-size: 1rem; color: var(--text-mid); max-width: 600px; margin: 0 auto;">
+            A free 30-minute introductory video call to explore your leadership goals, get personalized insights, and determine the best path forward. No cost. No commitment. Just a focused conversation designed to deliver value.
+          </p>
+        </div>
 
-        <!-- Left: Info -->
-        <div class="contact-info">
+        <!-- Calendly Embed -->
+        <div style="background: var(--white); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow); margin-bottom: 2rem;">
+          <div class="calendly-inline-widget" data-url="https://calendly.com/trainerac-nm" style="min-width:320px;height:630px;"></div>
+        </div>
 
-          <div class="clarity-banner">
-            <span class="tag">Free · 30 Minutes · Zoom</span>
-            <h3>Complimentary Clarity Session</h3>
-            <p>Start here. This no-cost virtual session is designed to deliver immediate value while helping us explore whether we're the right fit to work together. You'll walk away with clarity on your priorities and your next steps — no commitment required.</p>
-          </div>
-
-          <div style="background:var(--white); border-radius:var(--radius); padding:1.8rem; box-shadow:var(--shadow); margin-top:2rem;">
-            <h4 style="margin-bottom:1rem;">What to Expect</h4>
-            <div style="display:flex; flex-direction:column; gap:0.9rem;">
-              <div style="display:flex; gap:0.9rem; align-items:flex-start;">
-                <span style="color:var(--peach); font-weight:700; flex-shrink:0;">01</span>
-                <p style="margin:0; font-size:0.93rem;"><strong>Schedule your free 30-minute introductory video teleconference (EST).</strong> Book your consultation at <a href="https://calendly.com/trainerac-nm" style="color:var(--teal); font-weight:600;" target="_blank">https://calendly.com/trainerac-nm</a></p>
-              </div>
-              <div style="display:flex; gap:0.9rem; align-items:flex-start;">
-                <span style="color:var(--gold); font-weight:700; flex-shrink:0;">02</span>
-                <p style="margin:0; font-size:0.93rem;"><strong>Receive personalized recommendations</strong> for your leadership growth path.</p>
-              </div>
+        <!-- Additional Info -->
+        <div style="background: var(--sand); border-radius: var(--radius); padding: 2rem; margin-bottom: 2rem;">
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+            <div>
+              <h4 style="margin-bottom: 0.8rem; color: var(--teal);">What to Expect</h4>
+              <ul style="margin: 0; padding: 0; list-style: none; line-height: 1.8;">
+                <li style="margin-bottom: 0.5rem;">✓ 30 minutes over Zoom</li>
+                <li style="margin-bottom: 0.5rem;">✓ Personalized discussion of your leadership goals</li>
+                <li style="margin-bottom: 0.5rem;">✓ Tailored recommendations for your growth</li>
+              </ul>
+            </div>
+            <div>
+              <h4 style="margin-bottom: 0.8rem; color: var(--teal);">Come Prepared With</h4>
+              <ul style="margin: 0; padding: 0; list-style: none; line-height: 1.8;">
+                <li style="margin-bottom: 0.5rem;">✓ Your current leadership challenges</li>
+                <li style="margin-bottom: 0.5rem;">✓ What success looks like for you</li>
+                <li style="margin-bottom: 0.5rem;">✓ 30 minutes of uninterrupted time</li>
+              </ul>
+            </div>
+            <div>
+              <h4 style="margin-bottom: 0.8rem; color: var(--teal);">After the Session</h4>
+              <ul style="margin: 0; padding: 0; list-style: none; line-height: 1.8;">
+                <li style="margin-bottom: 0.5rem;">✓ Custom recommendations</li>
+                <li style="margin-bottom: 0.5rem;">✓ Clarity on your priorities</li>
+                <li style="margin-bottom: 0.5rem;">✓ Next steps (if interested)</li>
+              </ul>
             </div>
           </div>
         </div>
-
-
-
       </div>
     </div>
   </section>
