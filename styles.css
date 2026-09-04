@@ -80,6 +80,13 @@ section { padding: 80px 0; }
   white-space: nowrap;
 }
 
+@media (max-width: 768px) {
+  .section-label {
+    white-space: normal;
+    letter-spacing: 0.08em;
+  }
+}
+
 .section-intro {
   max-width: 680px;
   font-size: 1.2rem;
